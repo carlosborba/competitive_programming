@@ -14,4 +14,8 @@
 
 To print all elements of the stack, we print its top element and then pop (remove) it inside the loop. This process continues repeatedly until the stack is empty.
 
+### Monotonic Stack
 
+Monotonically increasing → the elements are in ascending order.
+
+Monotonic decreasing → the elements are in descending order.
