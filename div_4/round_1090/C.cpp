@@ -1,4 +1,4 @@
-#include <bits/stdtr1c++.h>
+#include <bits/stdc++.h>
 #include <vector>
 using namespace std;
 
@@ -12,11 +12,14 @@ int main()
     {
         cin >> n;
 
-        vector<int> a(3*n);
+        int inicial = n+1;
 
-        for(int i = 1; i <= a.size(); i++)
+        for(int i = 1; i <= n; i++)
         {
-            a[i-1] = i;
+            cout << i << " " << inicial << " " << inicial +1 << " ";
+
+            inicial += 2;
         }
+        cout << endl;
     }
 }
