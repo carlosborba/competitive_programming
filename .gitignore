@@ -1,0 +1,12 @@
+# Ignora qualquer arquivo executável .exe
+*.exe
+
+# Ignora pastas de compilação comuns
+build/
+bin/
+obj/
+
+# Ignora arquivos gerados pelo sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
