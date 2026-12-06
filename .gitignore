@@ -6,6 +6,14 @@ build/
 bin/
 obj/
 
+/basics
+/books
+/cp4
+/cph
+/notes
+/rec
+/ynwa
+
 # Ignora arquivos gerados pelo sistema operacional
 Thumbs.db
 desktop.ini

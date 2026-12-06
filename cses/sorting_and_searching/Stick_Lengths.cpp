@@ -29,7 +29,8 @@ const int INF = 1e9;
 const ll LINF = 1e18;
 const double EPS = 1e-9;
 
-void solve() {
+void solve()
+{
 }
 
 int main() {
